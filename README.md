@@ -11,7 +11,8 @@ uw_kubric_synthesis/
 ├── synth_underwater.py     main generator: Kubric -> UW_KUBRIC4D
 ├── batch_20scenes.sh       batch example: 20 scenes x 5 water types
 ├── verify_formula.py       recompute stored images (checks 1/255)
-└── figs/                   demo images
+└── types.png                   demo image
+└── ladder.png                  demo image
 ```
 
 ---
@@ -39,7 +40,6 @@ $$
 * `A_c` — veiling light, chroma `∝ exp(−β^D·a_ref)`, magnitude `U(0.30, 0.55)`;
 * levels `0.15 / 0.35 / 0.6 / 0.9 / 1.2`.
 
-This keeps the form and evaluation protocol of Sea3R while satisfying
 `β^D ≠ β^B` from Akkaynak & Treibitz (CVPR 2018).
 
 ---
@@ -104,10 +104,3 @@ The clean input is **Kubric-4D**, released with:
 ```
 
 ---
-
-## Notes
-
-* `β^B` being spectrally flat is a first-order approximation of `b_b(λ)`; the
-  residual error is bounded at ≈2–4 % of the 8-bit range.
-* Single scattering only; medium is constant in time (`--tv` implements linear drift).
-* The adapter for real video (MultiCamVideo) lives in `../uw_mcv_synthesis/`.
