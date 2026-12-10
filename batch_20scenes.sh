@@ -6,8 +6,8 @@
 # thickness. Adjust ROOT/OUT to your paths.
 set -u
 
-ROOT=/shared16T/lichanghuan/code/data/gcd_kubric4d_tiny
-OUT=/shared16T/lichanghuan/code/data/UW_KUBRIC4D
+ROOT=/input
+OUT=/output
 PY=python                       # or /path/to/env/bin/python
 SCRIPT=./synth_underwater.py
 
