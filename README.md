@@ -8,9 +8,6 @@ pixel by pixel from `meta.json`.
 ```
 uw_kubric_synthesis/
 ├── README.md               this document
-├── synth_underwater.py     main generator: Kubric -> UW_KUBRIC4D
-├── batch_20scenes.sh       batch example: 20 scenes x 5 water types
-├── verify_formula.py       recompute stored images (checks 1/255)
 └── types.png                   demo image
 └── ladder.png                  demo image
 ```
