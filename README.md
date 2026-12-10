@@ -44,41 +44,6 @@ $$
 
 ---
 
-## Quick start
-
-```bash
-python synth_underwater.py \
-  --root /path/to/gcd_kubric4d_tiny \
-  --out  /path/to/UW_KUBRIC4D \
-  --scenes scn02700 --types 1C \
-  --views 0,2,4,6,8,10,12,14 --frames 0-23 \
-  --levels 0.15,0.35,0.6,0.9,1.2 \
-  --beta_mode both --beta_b_mode flat --beta_b_scale 0.5 \
-  --meters_per_unit 0.6 --a_ref 0
-```
-
-Batch (20 scenes, water types round-robin, metric scale per type):
-
-```bash
-bash batch_20scenes.sh
-```
-
-Input per frame: RGB, metric depth, camera pose. Output per scene:
-`images_{clean,rand,L1..L5}`, `depth_cache`, `coverage`, `gt_mask`,
-`cams.json`, `time.json`, `meta.json`.
-
----
-
-## Verification
-
-```bash
-python verify_formula.py --dataset /path/to/UW_KUBRIC4D --levels L1,L3,L5
-```
-
-Maximum absolute error on the released dataset: **0.0039 = 1/255** (8-bit quantisation floor).
-
----
-
 ## Source dataset
 
 The clean input is **Kubric-4D**, released with:
