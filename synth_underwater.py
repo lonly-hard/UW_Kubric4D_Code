@@ -58,8 +58,8 @@ def linear_to_srgb(x):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--root", default="/shared16T/lichanghuan/code/data/gcd_kubric4d_tiny")
-    ap.add_argument("--out", default="/shared16T/lichanghuan/code/data/UW_KUBRIC4D")
+    ap.add_argument("--root", default="/input")
+    ap.add_argument("--out", default="/output")
     ap.add_argument("--scenes", default="scn02700")
     ap.add_argument("--types", default="", help="comma list, one Jerlov type per scene")
     ap.add_argument("--views", default="0,3,6,9,12,15")
