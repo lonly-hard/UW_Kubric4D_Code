@@ -20,11 +20,11 @@ uw_kubric_synthesis/
 
 Five water types (top: clean render, bottom: turbidity level L5):
 
-![water types](figs/types.png)
+![water types](/types.png)
 
 Turbidity ladder of one scene: `clean → rand → L1 … L5`:
 
-![ladder](figs/ladder.png)
+![ladder](/ladder.png)
 
 ---
 
